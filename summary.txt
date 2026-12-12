@@ -1,0 +1,8 @@
+Brent crude summary
+-------------------
+Latest price: $101.36 (2026-12-08)
+Average, last 12 months: $94.32  (+35.0% vs prior 12 months)
+All-time high in data: $143.95 on 2008-07-03
+Lowest since 2000: $9.12 on 2020-04-21
+Most volatile year: 2020 (110% annualised)
+Calmest year: 2013 (18% annualised)
